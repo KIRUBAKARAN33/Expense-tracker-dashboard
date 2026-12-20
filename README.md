@@ -68,7 +68,7 @@ Expense-Tracker/
 
 ## Output Screenshots
 
-The project output screenshots are available in the `outputscreenshots` folder.
+The project output screenshots are available in the "sample output1&2".
 
 ## Conclusion
 
